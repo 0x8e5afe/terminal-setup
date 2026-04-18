@@ -43,7 +43,7 @@ bash setup.sh
 Or directly:
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/0x8e5afe/terminal-setup/main/setup.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/0x8e5afe/terminal-setup/refs/heads/main/setup.sh)
 ```
 
 After the script completes:
